@@ -1,38 +1,102 @@
-.App {
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #eaf4ff, #ffffff);
+}
+
+.app {
   text-align: center;
+  padding: 30px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+  color: #0d47a1;
+  margin-bottom: 10px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h2 {
+  color: #1565c0;
+  margin-bottom: 25px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.form {
+  background: white;
+  width: 70%;
+  margin: auto;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0, 102, 255, 0.12);
+}
+
+.form input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #90caf9;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.form input:focus {
+  outline: none;
+  border: 1px solid #1565c0;
+}
+
+.form button {
+  background: #1565c0;
   color: white;
+  border: none;
+  padding: 12px 22px;
+  margin-top: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
 }
 
-.App-link {
-  color: #61dafb;
+.form button:hover {
+  background: #0d47a1;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.students {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 35px;
+  gap: 20px;
 }
+
+.card {
+  background: white;
+  width: 280px;
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(21, 101, 192, 0.12);
+  text-align: left;
+}
+
+.card h3 {
+  color: #0d47a1;
+  margin-top: 0;
+}
+
+.card p {
+  color: #333;
+  margin: 8px 0;
+}
+
+.card button {
+  background: #1976d2;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  margin-right: 10px;
+  margin-top: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #0d47a1;
+}
+
